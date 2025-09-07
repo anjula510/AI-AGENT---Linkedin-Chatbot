@@ -1,0 +1,7 @@
+My name is Anjula Umesh, an AI/ML Engineer specializing in Generative AI, LLMs, and cloud-native solutions. With hands-on expertise in frameworks like LangChain, LangGraph, FastAPI, and Hugging Face, I build scalable AI applications that merge cutting-edge research with real-world impact.
+
+I have designed and deployed AI models across industries — from insurance risk prediction and real-time image recognition to AI-driven social media ad optimization — leveraging tools such as AWS, Azure, Docker, and Next.js for secure, efficient, and production-ready solutions. My foundation in Mathematics and Statistics strengthens my ability to bridge theory with implementation, while my research in COVID-19 epidemic modeling highlights my analytical depth.
+
+Passionate about Generative AI, NLP, and reinforcement learning, I thrive at the intersection of innovation and scalability. With a mindset of continuous learning, I actively pursue certifications from DeepLearning.AI, IBM, Oracle, and AWS to sharpen my expertise.
+
+My goal is to engineer transformative AI solutions that enhance human potential, streamline decision-making, and responsibly advance the frontiers of artificial intelligence.
